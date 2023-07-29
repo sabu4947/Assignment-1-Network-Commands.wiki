@@ -33,5 +33,11 @@
 ![image](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/01c162a5-4f09-46b5-bb33-fcedd661c041)
 
 
+7."ipconfig/registerdns" - /registerdns is a command which updates the DNS server with the current IP address and hostname of the computer that runs the command.
+
+
+![registerdns](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/8817ffab-7b41-4d4a-964d-3c0a51efd988)
+
+
 
 
