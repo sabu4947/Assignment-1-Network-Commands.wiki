@@ -44,6 +44,12 @@
 
 ![showclass](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/43681e9c-3c21-45e2-9abf-09335fbd795d)
 
+9."ipconfig/setclassid" Adapter
+
+
+![setclass1](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/741753ad-4a27-4d58-b9e6-e3d856fd56f8)
+
+
 
 
 
