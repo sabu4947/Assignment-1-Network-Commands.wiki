@@ -123,6 +123,20 @@ nslook -type= A google.com The A DNS Record usually holds a 32 bit IPv4 address,
 ![net p](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/cde6b9dc-e83e-4000-8288-61ad290db0f2)
 
 
+20."netstat -s" - This command shows statistics for each protocol.
+
+
+
+![net s1](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/c348de98-b18e-4863-a189-2a02c0a7539e)
+
+![net s2](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/574006d9-0ae9-4f2a-9523-a5cca9a37929)
+
+![net s3](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/5ae45e8d-b6c1-44a4-9e8d-1b671ab2d341)
+
+![net s4](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/c5fc5dc8-db8e-49b9-b965-567ad075f4f9)
+
+
+
 
 
 
