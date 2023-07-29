@@ -137,6 +137,17 @@ nslook -type= A google.com The A DNS Record usually holds a 32 bit IPv4 address,
 
 
 
+21."netstat -r" - This command is used to display the IP routing table
+
+
+
+![net r1](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/e1d43bc6-2f53-4980-9b86-1a2efebac948)
+
+![net r2](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/58dcb519-3548-4198-b39c-897dba51f6f4)
+
+
+
+
 
 
 
