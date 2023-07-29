@@ -50,6 +50,15 @@
 ![setclass1](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/741753ad-4a27-4d58-b9e6-e3d856fd56f8)
 
 
+10."ipconfig/?"
+
+11."ping" - ping is a command which is used to test the reachability of a host on an Internet Protocol network.
+
+
+![ping](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/f32013d4-bc58-4be4-a63e-6507740a9b85)
+
+
+
 
 
 
