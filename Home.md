@@ -70,6 +70,14 @@ If "ping" not reachable
 ![tracert](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/5858493e-a4a9-4b96-aa62-d8a5c16ab995)
 
 
+13."nslookup" - nslookup is a network administration command-line tool for querying the Domain Name System to obtain the mapping between domain name and IP address, or other DNS records.
+
+
+
+![nslookup](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/74439c94-9340-4cf6-ace7-5de0df5e05a2)
+
+
+
 
 
 
