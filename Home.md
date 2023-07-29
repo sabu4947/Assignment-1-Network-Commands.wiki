@@ -19,6 +19,11 @@
 
 ![release](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/1b8de866-55af-4043-aedd-ee70c1c9847c)
 
+5"ipconfig/flushdns" - /flushdns is a command which removes this stored cache and forces your device to retrieve the information from the DNS again.
+
+![flushdns](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/d2009d19-d4af-47b5-baca-78b98494be61)
+
+
 
 
 
