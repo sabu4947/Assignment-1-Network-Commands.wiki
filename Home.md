@@ -1,8 +1,24 @@
-1.ipconfig - ipconfig is a command which displays all current TCP/IP network configuration values and refreshes Dynamic Host Configuration Protocol (DHCP) and Domain Name System (DNS).
+1."ipconfig" - ipconfig is a command which displays all current TCP/IP network configuration values and refreshes Dynamic Host Configuration Protocol (DHCP) and Domain Name System (DNS).
 
 
 ![ipconfig](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/80519aa7-f6b9-4fc9-b730-6ffaa411db2c)
 
-2.ipconfig /all - ipconfig /all is a command to show all the information about our network adapter,so we will need to use the /all parameter.
+2."ipconfig/all" - /all is a command to show all the information about our network adapter,so we will need to use the /all parameter.
+
+
+![all 1](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/48dc9caf-7ead-4e6f-bbcc-ebbbac0e1f1f)
+
+![all 2](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/629066b7-b97b-489e-8bec-bdf995dbc7a9)
+
+3."ipconfig/renew" - /renew is a command that orders your DHCP client to renegotiate an IP address lease with the DHCP server on your router.
+
+![renew](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/5d919d86-a8ae-4ed0-8055-89ac584976b8)
+
+
+4."ipconfig/release" - /release is a command executed to force the client to immediately give up its lease by sending the server a DHCP release notification.
+
+![release](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/1b8de866-55af-4043-aedd-ee70c1c9847c)
+
+
 
 
