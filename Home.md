@@ -64,6 +64,13 @@ If "ping" not reachable
 ![ping not reach](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/81cfbc92-a937-410c-9c50-ff61137304fe)
 
 
+12."tracert" - tracert is a command which determines the route to a destination by sending Internet Control Message Protocol (ICMP) echo packets to the destination.
+
+
+![tracert](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/5858493e-a4a9-4b96-aa62-d8a5c16ab995)
+
+
+
 
 
 
