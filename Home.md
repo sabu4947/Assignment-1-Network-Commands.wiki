@@ -19,10 +19,18 @@
 
 ![release](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/1b8de866-55af-4043-aedd-ee70c1c9847c)
 
-5"ipconfig/flushdns" - /flushdns is a command which removes this stored cache and forces your device to retrieve the information from the DNS again.
+5."ipconfig/flushdns" - /flushdns is a command which removes this stored cache and forces your device to retrieve the information from the DNS again.
 
 ![flushdns](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/d2009d19-d4af-47b5-baca-78b98494be61)
 
+
+6."ipconfig/displaydns" - "displaydns" is a command which displays the contents of the DNS client resolver cache.
+
+
+![displaydns1](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/de1b3bd0-c2c0-46ff-bced-8532816f0403)
+
+
+![image](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/01c162a5-4f09-46b5-bb33-fcedd661c041)
 
 
 
