@@ -58,6 +58,13 @@
 ![ping](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/f32013d4-bc58-4be4-a63e-6507740a9b85)
 
 
+If "ping" not reachable
+
+
+![ping not reach](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/81cfbc92-a937-410c-9c50-ff61137304fe)
+
+
+
 
 
 
