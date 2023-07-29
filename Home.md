@@ -105,6 +105,19 @@ nslook -type= A google.com The A DNS Record usually holds a 32 bit IPv4 address,
 ![netstat e](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/0c5f491b-8515-4593-91df-e85bce87b249)
 
 
+17."netstat -n" - This command is used for Numerical display of addresses and port numbers.
+
+
+![netstat n](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/9d234735-ea06-4ca2-9150-ba47f0b94471)
+
+
+"netstat -0"
+
+![net o](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/8cdd76d7-5584-4fdf-8b92-c5571fea36ef)
+
+
+
+
 
 
 
