@@ -146,6 +146,13 @@ nslook -type= A google.com The A DNS Record usually holds a 32 bit IPv4 address,
 ![net r2](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/58dcb519-3548-4198-b39c-897dba51f6f4)
 
 
+22."arp -a" - This command is used to display the ARP table for a particular IP address. It also shows all the entries of the ARP cache or table.
+
+
+![arp -a](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/1bfed79d-fb65-4a87-86b4-7244a6a3f405)
+
+
+
 
 
 
