@@ -77,6 +77,19 @@ If "ping" not reachable
 ![nslookup](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/74439c94-9340-4cf6-ace7-5de0df5e05a2)
 
 
+nslook -type= A google.com The A DNS Record usually holds a 32 bit IPv4 address, whereas the AAAA DNS Record holds a 128 bit IPv6 address.
+
+
+![nslookup typeA](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/9aaedef9-d0cf-48ac-9c66-68c3f413f015)
+
+
+14."netstat" - netstat is a command that generates displays that show network status and protocol statistics.
+
+
+![netstat](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/6eac038c-d886-4f2f-bd5b-0daf7916a8cf)
+
+
+
 
 
 
