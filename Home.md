@@ -39,5 +39,11 @@
 ![registerdns](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/8817ffab-7b41-4d4a-964d-3c0a51efd988)
 
 
+8."ipconfig/showclassid" - /showclassid Adapater, parameter will display the DHCP class ID for a specified adapter.
+
+
+![showclass](https://github.com/sabu4947/Assignment-1-Network-Commands/assets/54542719/43681e9c-3c21-45e2-9abf-09335fbd795d)
+
+
 
 
